@@ -652,11 +652,11 @@ nano README.md
 
 ### Step 2: Mukalil Ullathu Full Ayi Paste Cheyyu
 
-### Step 3: Save Cheyyu
+### Step 3: Save
 
 `Ctrl+O` → `Enter` → `Ctrl+X`
 
-### Step 4: GitHub-il Upload Cheyyu
+### Step 4: Upload in GitHub 
 
 ```bash
 git init
